@@ -1,0 +1,48 @@
+name: kizuki_checker
+description: "An app to screen for developmental disorders."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.3 <4.0.0'
+
+
+# ───────── 依存ライブラリ ─────────
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # --- 既存パッケージ ---
+  cupertino_icons: ^1.0.2
+  flutter_tts: ^3.8.5
+  provider: ^6.1.1
+  shared_preferences: ^2.2.2
+  path_provider: ^2.1.1
+  intl: ^0.18.1
+  pdf: ^3.10.4
+  printing: ^5.11.0
+
+  # --- 追加パッケージ ---
+  syncfusion_flutter_gauges: ^24.2.4
+  google_fonts: ^6.2.1          # ← バージョン更新！
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+# ───────── Flutter 固有設定 ─────────
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/data/
+  fonts:
+    - family: NotoSansJP
+      fonts:
+        - asset: lib/assets/fonts/NotoSansJP-Regular.ttf
+          weight: 400
+        - asset: lib/assets/fonts/NotoSansJP-Bold.ttf
+          weight: 700

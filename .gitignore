@@ -1,0 +1,58 @@
+# ─────────────────────────────────────────
+# kizuki: gitignore (Flutter multi-platform)
+# 変更点ヘッダー
+# - 生成物/キャッシュ/IDE設定を網羅。誤コミット防止と容量削減。
+# 既知の注意
+# - pubspec.lock は Flutter では通常コミット推奨。ここでは保持。
+# ─────────────────────────────────────────
+
+# Flutter & Dart
+.dart_tool/
+.packages
+.flutter-plugins
+.flutter-plugins-dependencies
+.melos_tool/
+coverage/
+build/
+
+# Platform specific
+android/.gradle/
+android/build/
+android/local.properties
+android/app/release/
+ios/Pods/
+ios/DerivedData/
+ios/.symlinks/
+macos/Pods/
+linux/build/
+windows/**/x64/Release/
+windows/**/x64/Profile/
+windows/**/x64/Debug/
+web/.dart_tool/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Logs & temp
+*.log
+*.tmp
+*.swp
+*.swo
+
+# Fastlane, CocoaPods caches (if any)
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+*.ipa
+*.xcarchive
+
+# Others occasionally appearing
+.DS_Store
+Thumbs.db
+
+# Quarantine bucket created by housekeeping
+Z_QUARANTINE_*/
+tools/housekeeping/_logs/
+tools/housekeeping/_reports/
